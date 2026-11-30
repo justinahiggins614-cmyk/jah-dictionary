@@ -58221,6 +58221,7 @@
 {"w": "venenation", "pos": "noun", "d": ["The act of poisoning."], "src": "iwb"}
 {"w": "venene", "pos": "", "d": [], "src": "iwb", "unsure": true}
 {"w": "venenose", "pos": "adjective", "d": ["Venomous; poisonous."], "src": "iwb"}
+{"w": "technological singularity", "pos": "noun", "d": ["The hypothetical future moment when self-improving artificial intelligence surpasses human intelligence and grows beyond human control; a hypothesis, not a proven event."], "src": "iwb"}
 {"w": "-genous", "pos": "adjective", "d": ["Full of -gen; having the nature of -gen."], "src": "template", "rule": "suffix:ous:-gen"}
 {"w": "-ics", "pos": "noun", "d": ["Plural of -ic."], "src": "template", "rule": "suffix:s:-ic"}
 {"w": "-wards", "pos": "noun", "d": ["Plural of -ward."], "src": "template", "rule": "suffix:s:-ward"}
@@ -91799,7 +91800,7 @@
 {"w": "singsong", "pos": "", "d": ["A song connected with sing."], "src": "template", "rule": "compound:sing+song"}
 {"w": "singular", "pos": "", "d": ["A gular connected with sin."], "src": "template", "rule": "compound:sin+gular"}
 {"w": "singularist", "pos": "noun", "d": ["One who practices or supports singular."], "src": "template", "rule": "suffix:ist:singular"}
-{"w": "singularity", "pos": "noun", "d": ["The quality or state of being singular."], "src": "template", "rule": "suffix:ity:singular"}
+{"w": "singularity", "pos": "noun", "d": ["The quality or state of being singular.", "The technological singularity: the hypothetical future moment when self-improving artificial intelligence surpasses human intelligence and grows beyond human control."], "src": "template", "rule": "suffix:ity:singular"}
 {"w": "singularize", "pos": "verb", "d": ["To make singular; to become singular."], "src": "template", "rule": "suffix:ize:singular"}
 {"w": "singularly", "pos": "adverb", "d": ["In a singular manner."], "src": "template", "rule": "suffix:ly:singular"}
 {"w": "singult", "pos": "", "d": ["A gult connected with sin."], "src": "template", "rule": "compound:sin+gult"}

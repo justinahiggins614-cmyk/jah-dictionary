@@ -4,8 +4,8 @@
   "creator": "Justin Addam Higgins (JAH)",
   "description": "Manon's own Signature Dictionary: every English word with original definitions, read-aloud, word programs, and a personal AI teacher.",
   "for_bots": "Machine-readable manifest. Humans use the site above; bots, scrapers, and AI assistants should use the endpoints below — plain JSON/JSONL over HTTPS, no JavaScript needed.",
-  "records_approx": 1250107,
-  "records_as_of": "2026-10-21",
+  "records_approx": 1669625,
+  "records_as_of": "2026-12-01",
   "note": "Counts grow on automated schedules; re-read this file for the latest shape of the data.",
   "endpoints": [
     {
@@ -16,7 +16,7 @@
     {
       "path": "data/dict/<chunk>.jsonl.gz",
       "format": "gzipped jsonl",
-      "desc": "Dictionary entries, one JSON object per line (1251 chunks, 1000 entries each)."
+      "desc": "Dictionary entries, one JSON object per line (1670 chunks, 1000 entries each)."
     },
     {
       "path": "data/index/stamp.idx.json.gz",
@@ -51,10 +51,11 @@
   "raw_example": "https://raw.githubusercontent.com/justinahiggins614-cmyk/jah-dictionary/master/data/index/dict.idx.json.gz",
   "sitemap": "https://justinahiggins614-cmyk.github.io/jah-dictionary/sitemap-index.xml",
   "schema_version": "1.1",
-  "catalog_revision": 41,
-  "generated_at": "2026-10-21T09:21:31+00:00",
-  "defined": 99579,
-  "defined_authored": 58223,
-  "defined_template": 41356,
-  "pending_definitions": 2644
+  "catalog_revision": 51,
+  "generated_at": "2026-12-01T09:40:24+00:00",
+  "defined": 472445,
+  "defined_authored": 58268,
+  "defined_template": 90841,
+  "pending_definitions": 28485,
+  "defined_reference": 323336
 }

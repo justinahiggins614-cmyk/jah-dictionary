@@ -6,108 +6,108 @@
   },
   "a": {
    "file": "data/lexical/shard-a.json",
-   "count": 7519
+   "count": 34231
   },
   "b": {
    "file": "data/lexical/shard-b.json",
-   "count": 5122
+   "count": 26313
   },
   "c": {
    "file": "data/lexical/shard-c.json",
-   "count": 9388
+   "count": 43027
   },
   "d": {
    "file": "data/lexical/shard-d.json",
-   "count": 6018
+   "count": 25419
   },
   "e": {
    "file": "data/lexical/shard-e.json",
-   "count": 4715
+   "count": 18861
   },
   "f": {
    "file": "data/lexical/shard-f.json",
-   "count": 3781
+   "count": 16495
   },
   "g": {
    "file": "data/lexical/shard-g.json",
-   "count": 3112
+   "count": 15819
   },
   "h": {
    "file": "data/lexical/shard-h.json",
-   "count": 3813
+   "count": 19916
   },
   "i": {
    "file": "data/lexical/shard-i.json",
-   "count": 4890
+   "count": 16316
   },
   "j": {
    "file": "data/lexical/shard-j.json",
-   "count": 752
+   "count": 4103
   },
   "k": {
    "file": "data/lexical/shard-k.json",
-   "count": 846
+   "count": 7361
   },
   "l": {
    "file": "data/lexical/shard-l.json",
-   "count": 3146
+   "count": 14203
   },
   "m": {
    "file": "data/lexical/shard-m.json",
-   "count": 5669
+   "count": 29555
   },
   "n": {
    "file": "data/lexical/shard-n.json",
-   "count": 1933
+   "count": 17840
   },
   "o": {
    "file": "data/lexical/shard-o.json",
-   "count": 2972
+   "count": 15926
   },
   "p": {
    "file": "data/lexical/shard-p.json",
-   "count": 9328
+   "count": 46664
   },
   "q": {
    "file": "data/lexical/shard-q.json",
-   "count": 580
+   "count": 2675
   },
   "r": {
    "file": "data/lexical/shard-r.json",
-   "count": 4476
+   "count": 21196
   },
   "s": {
    "file": "data/lexical/shard-s.json",
-   "count": 11375
+   "count": 51785
   },
   "t": {
    "file": "data/lexical/shard-t.json",
-   "count": 5395
+   "count": 26706
   },
   "u": {
    "file": "data/lexical/shard-u.json",
-   "count": 2424
+   "count": 24341
   },
   "v": {
    "file": "data/lexical/shard-v.json",
-   "count": 1707
+   "count": 7349
   },
   "w": {
    "file": "data/lexical/shard-w.json",
-   "count": 2273
+   "count": 9488
   },
   "x": {
    "file": "data/lexical/shard-x.json",
-   "count": 139
+   "count": 966
   },
   "y": {
    "file": "data/lexical/shard-y.json",
-   "count": 324
+   "count": 1915
   },
   "z": {
    "file": "data/lexical/shard-z.json",
-   "count": 427
+   "count": 2361
   }
  },
- "total": 102223
+ "total": 500930
 }

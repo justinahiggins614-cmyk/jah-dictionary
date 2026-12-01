@@ -53604,3 +53604,48 @@
 {"w":"venenation","pos":"noun","d":["The act of poisoning."],"src":"iwb"}
 {"w":"venene","pos":"","d":[],"src":"iwb","unsure":true}
 {"w":"venenose","pos":"adjective","d":["Venomous; poisonous."],"src":"iwb"}
+{"w": "aardvark", "pos": "noun", "d": ["A burrowing mammal of Africa that eats ants and termites."], "src": "iwb"}
+{"w": "airplane", "pos": "noun", "d": ["A machine with wings that flies through the air carrying people or goods."], "src": "iwb"}
+{"w": "audio", "pos": "noun", "d": ["Sound that is recorded or sent by electronic means."], "src": "iwb"}
+{"w": "backpack", "pos": "noun", "d": ["A bag carried on the back with straps over the shoulders."], "src": "iwb"}
+{"w": "bae", "pos": "noun", "d": ["A word of love for a sweetheart."], "src": "iwb"}
+{"w": "bathroom", "pos": "noun", "d": ["A room with a toilet and a place to wash."], "src": "iwb"}
+{"w": "bluetooth", "pos": "noun", "d": ["A way for nearby devices to send data to each other without wires."], "src": "iwb"}
+{"w": "bussin", "pos": "adjective", "d": ["Very good, said of food that tastes great."], "src": "iwb"}
+{"w": "cellphone", "pos": "noun", "d": ["A small telephone that works without wires and can be carried anywhere."], "src": "iwb"}
+{"w": "database", "pos": "noun", "d": ["A store of facts on a computer that can be searched and used."], "src": "iwb"}
+{"w": "delulu", "pos": "adjective", "d": ["Believing something that is not true, especially about love."], "src": "iwb"}
+{"w": "download", "pos": "verb", "d": ["To take data from another computer onto your own."], "src": "iwb"}
+{"w": "email", "pos": "noun", "d": ["A message sent from one computer to another over the internet."], "src": "iwb"}
+{"w": "ghosting", "pos": "noun", "d": ["The act of ending a friendship or love affair by suddenly stopping all contact."], "src": "iwb"}
+{"w": "glizzy", "pos": "noun", "d": ["A hot dog."], "src": "iwb"}
+{"w": "goated", "pos": "adjective", "d": ["Said to be the greatest of all time."], "src": "iwb"}
+{"w": "gyatt", "pos": "interjection", "d": ["An exclamation of surprise, often at someone very good-looking."], "src": "iwb"}
+{"w": "hamburger", "pos": "noun", "d": ["A flat round cake of ground beef served in a bun."], "src": "iwb"}
+{"w": "helicopter", "pos": "noun", "d": ["An aircraft that flies with spinning blades and can rise straight up and hover."], "src": "iwb"}
+{"w": "internet", "pos": "noun", "d": ["The worldwide system of linked computers that share information."], "src": "iwb"}
+{"w": "laptop", "pos": "noun", "d": ["A small computer that can be carried and used on the lap."], "src": "iwb"}
+{"w": "mewing", "pos": "noun", "d": ["The act of pressing the tongue to the roof of the mouth to try to change the shape of the jaw."], "src": "iwb"}
+{"w": "microwave", "pos": "noun", "d": ["An oven that cooks food quickly with short radio waves."], "src": "iwb"}
+{"w": "pasta", "pos": "noun", "d": ["Food made from flour dough shaped and boiled, such as noodles."], "src": "iwb"}
+{"w": "pizza", "pos": "noun", "d": ["A flat round bread topped with tomato, cheese, and other foods and baked."], "src": "iwb"}
+{"w": "rizz", "pos": "noun", "d": ["Skill in charming or attracting someone you like."], "src": "iwb"}
+{"w": "scanner", "pos": "noun", "d": ["A machine that reads a picture or a document and turns it into a digital copy."], "src": "iwb"}
+{"w": "screwdriver", "pos": "noun", "d": ["A tool used to turn screws."], "src": "iwb"}
+{"w": "semiconductor", "pos": "noun", "d": ["A material that carries electric current less well than a metal but better than an insulator, used to make computer chips."], "src": "iwb"}
+{"w": "skibidi", "pos": "adjective", "d": ["A nonsense word used as a joke, often to mean something good or bad."], "src": "iwb"}
+{"w": "smartphone", "pos": "noun", "d": ["A mobile telephone that can also run apps and reach the internet."], "src": "iwb"}
+{"w": "software", "pos": "noun", "d": ["The programs that tell a computer what to do."], "src": "iwb"}
+{"w": "stan", "pos": "noun", "d": ["A fan who loves a singer, actor, or other famous person far too much."], "src": "iwb"}
+{"w": "suitcase", "pos": "noun", "d": ["A box with a handle for carrying clothes when traveling."], "src": "iwb"}
+{"w": "sunglasses", "pos": "noun", "d": ["Dark glasses worn to shield the eyes from bright sun."], "src": "iwb"}
+{"w": "sus", "pos": "adjective", "d": ["Acting in a way that makes people think something is wrong or hidden."], "src": "iwb"}
+{"w": "taxi", "pos": "noun", "d": ["A car that carries passengers for a fare."], "src": "iwb"}
+{"w": "television", "pos": "noun", "d": ["A machine that shows moving pictures with sound sent from far away."], "src": "iwb"}
+{"w": "upload", "pos": "verb", "d": ["To send data from your own computer to another computer."], "src": "iwb"}
+{"w": "username", "pos": "noun", "d": ["The name a person uses to sign in to a computer or website."], "src": "iwb"}
+{"w": "video", "pos": "noun", "d": ["Moving pictures recorded or shown with sound."], "src": "iwb"}
+{"w": "website", "pos": "noun", "d": ["A set of pages on the internet under one name."], "src": "iwb"}
+{"w": "wifi", "pos": "noun", "d": ["A way for computers and phones to join the internet without wires."], "src": "iwb"}
+{"w": "yeet", "pos": "verb", "d": ["To throw something with great force."], "src": "iwb"}
+{"w": "yolo", "pos": "interjection", "d": ["You only live once, said to mean that you should enjoy life now."], "src": "iwb"}

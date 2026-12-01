@@ -472,6 +472,7 @@ def refresh_api(stats):
     api["generated_at"] = stats.get("generated_at")
     api["defined"] = stats.get("defined")
     api["defined_authored"] = stats.get("defined_authored")
+    api["defined_reference"] = stats.get("defined_reference")
     api["defined_template"] = stats.get("defined_template")
     api["pending_definitions"] = stats.get("pending_definitions")
     if not any("stamp.idx" in str(ep.get("path", "")) for ep in api.get("endpoints", [])):
@@ -560,13 +561,14 @@ def write_stats(n_words, n_terms):
         "total": n_words + n_terms,
         "defined": int(cov.get("defined", 0)),
         "defined_authored": int(cov.get("authored", 0)),
+        "defined_reference": int(cov.get("reference", 0)),
         "defined_template": int(cov.get("templates", 0)),
         "pending_definitions": int(cov.get("pending", 0)),
         "last_updated": datetime.date.today().isoformat(),
         "generated_at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"),
         "catalog_revision": prev_rev + 1,
         "data_hash": data_hash,
-        "source": "The Signature Dictionary (original definitions)",
+        "source": "The Signature Dictionary",
     }
     with open(spath, "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=1)

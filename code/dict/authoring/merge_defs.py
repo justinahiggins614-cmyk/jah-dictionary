@@ -23,6 +23,25 @@ def add(path):
     return n
 na=sum(add(f) for f in sorted(glob.glob(os.path.join(DDEF,"iwb_batch_*.jsonl"))))
 nd=add(os.path.join(DDEF,"iwb_drip.jsonl")) if os.path.exists(os.path.join(DDEF,"iwb_drip.jsonl")) else 0
+# Reference definitions (2026-12-01 gap fix): public-dictionary definitions
+# (Wiktionary via kaikki.org, WordNet 3.0) for words no editor has authored.
+# Gaps only -- never overrides an authored definition. src stays the
+# reference source name, so the page can badge it REFERENCE.
+nr=0
+refpath=os.path.join(DDEF,"reference.jsonl")
+if os.path.exists(refpath):
+    with open(refpath, encoding="utf-8") as f:
+        for line in f:
+            line=line.strip()
+            if not line: continue
+            try: r=json.loads(line)
+            except Exception: continue
+            key=str(r.get("w","")).lower()
+            if not key or key in merged: continue
+            r["src"]=r.get("src") or "reference"
+            d=r.get("d") or []
+            r["d"]=[str(s).strip() for s in d if str(s).strip()][:3]
+            merged[key]=r; order.append(key); nr+=1
 nt=0
 with open(os.path.join(DDEF,"templates.jsonl"), encoding="utf-8") as f:
     for line in f:
@@ -34,5 +53,6 @@ raw=json.load(open(os.path.join(ROOT,"code","dict","build","dictionary.json")))
 missing=[w for w in raw if w.lower() not in merged]
 json.dump({"defined":len(merged),
            "authored":sum(1 for v in merged.values() if v.get("src")=="iwb"),
+           "reference":nr,
            "templates":nt,"pending":len(missing)}, open(os.path.join(DDEF,"coverage.json"),"w"), indent=1)
-print("authored(batch+drip): %d+%d  templates: %d  total: %d  pending: %d" % (na,nd,nt,len(merged),len(missing)))
+print("authored(batch+drip): %d+%d  reference: %d  templates: %d  total: %d  pending: %d" % (na,nd,nr,nt,len(merged),len(missing)))

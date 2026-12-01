@@ -9,7 +9,7 @@ run, so the static fallback is never a lie.
 
 Stamps, idempotently:
   - entries / headwords / catalog-term static counts
-  - defined (authored + template) / pending-definition counts (new stat rows)
+  - defined (authored + reference + template) / pending-definition counts (new stat rows)
   - "Snapshot as of <date>" line + "last synchronized" timestamp
   - meta description entry count
 All replacements are asserted; a missed marker fails loudly, never silently.
@@ -34,12 +34,13 @@ def main():
     try:
         cov = json.load(open(DEFPATH, encoding="utf-8"))
     except Exception:
-        cov = {"defined": 0, "authored": 0, "templates": 0, "pending": 0}
+        cov = {"defined": 0, "authored": 0, "reference": 0, "templates": 0, "pending": 0}
     entries = stats["total"]
     words = stats["words"]
     terms = stats["terms"]
     defined = cov.get("defined", 0)
     authored = cov.get("authored", 0)
+    reference = cov.get("reference", 0)
     templated = cov.get("templates", 0)
     pending = cov.get("pending", 0)
     date = stats.get("last_updated", "")
@@ -86,8 +87,8 @@ def main():
     # --- prose "N English headwords" mentions (meta + body copy) ---
     # These went stale when the word drip grew the corpus from 102,218 ->
     # 102,223; stamp them from stats.json so they never drift again.
-    # meta / og / twitter descriptions: "... original definitions for N English headwords, ..."
-    hwmeta_pat = re.compile(r'(original definitions for )[\d,]+( English headwords)')
+    # meta / og / twitter descriptions: "... definitions for N English headwords, ..."
+    hwmeta_pat = re.compile(r'(definitions for )[\d,]+( English headwords)')
     matches = hwmeta_pat.findall(html)
     assert matches, "headword meta count marker not found"
     html = hwmeta_pat.sub(lambda m: m.group(1) + fmt(words) + m.group(2), html)
@@ -108,7 +109,8 @@ def main():
     defined_block = (
         '<div class="stat" role="listitem" data-stat="defined"><div class="n">' + fmt(defined) +
         '</div><div class="l">Defined headwords &mdash; ' + fmt(authored) +
-        ' authored by Signature Dictionary editors, ' + fmt(templated) +
+        ' authored by Signature Dictionary editors, ' + fmt(reference) +
+        ' from public reference dictionaries, ' + fmt(templated) +
         ' template-derived. The rest await their authored definition.</div></div>\n' +
         '<div class="stat" role="listitem" data-stat="pending"><div class="n">' + fmt(pending) +
         '</div><div class="l">Headwords pending &mdash; real headwords whose authored definition the Signature Dictionary editors are still writing. They carry a deterministic JAH reading now.</div></div>'
